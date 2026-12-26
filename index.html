@@ -27,7 +27,7 @@ dialog{width:min(460px,94vw);border:2px solid var(--gold);border-radius:8px;back
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const MARGIN=3000;
 // Paste your Supabase Project URL and anon public key here
-const DB=supabase.createClient('YOUR_SUPABASE_URL','YOUR_ANON_KEY');
+const DB=supabase.createClient('const DB=supabase.createClient('https://coxjmillzzvgssotgphz.supabase.co','sb_publishable_C9n98KcSwSBDvlSFecmFdw_CP8J2h_2');','YOUR_ANON_KEY');
 let S={groups:[],books:[],agents:[],taken:{},me:null,inf:0};
 const run=async q=>{const r=await q;if(r.error)throw r.error;return r.data};
 async function load(){const{data:{session}}=await DB.auth.getSession();S={groups:[],books:[],agents:[],taken:{},me:null,inf:0};
